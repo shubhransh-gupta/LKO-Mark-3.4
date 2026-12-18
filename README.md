@@ -14,20 +14,20 @@
 
 <br/>
 
-[![Status](https://img.shields.io/badge/FLIGHT_TEST-UNDER_ACTIVE_DEVELOPMENT-ffaa00?style=for-the-badge&logo=electron&logoColor=black)](https://github.com/shubhransh-gupta/LKO-Mark-3.4)
-[![macOS](https://img.shields.io/badge/PLATFORM-macOS_12+-00d2ff?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/shubhransh-gupta/LKO-Mark-3.4)
+[![Status](https://img.shields.io/badge/FLIGHT_TEST-UNDER_ACTIVE_DEVELOPMENT-ffaa00?style=for-the-badge&logo=electron&logoColor=black)](https://github.com/Yajur-Veda/LKO-Mark-3.4)
+[![macOS](https://img.shields.io/badge/PLATFORM-macOS_12+-00d2ff?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/Yajur-Veda/LKO-Mark-3.4)
 [![Engine](https://img.shields.io/badge/NEURAL_CORE-GEMINI_FLASH_LITE-00ffaa?style=for-the-badge&logo=google&logoColor=white)](https://aistudio.google.com)
 [![License](https://img.shields.io/badge/PROTOCOL-MIT_STARK_INITIATIVE-ff2255?style=for-the-badge)](LICENSE)
 
 <br/>
 
-[![Stars](https://img.shields.io/github/stars/shubhransh-gupta/LKO-Mark-3.4?style=social)](https://github.com/shubhransh-gupta/LKO-Mark-3.4/stargazers)
-[![Forks](https://img.shields.io/github/forks/shubhransh-gupta/LKO-Mark-3.4?style=social)](https://github.com/shubhransh-gupta/LKO-Mark-3.4/network/members)
-[![Tweet](https://img.shields.io/twitter/url?url=https%3A%2F%2Fgithub.com%2Fshubhransh-gupta%2FLKO-Mark-3.4&text=%E2%9A%A1%20LKO%20Mark%203.4%20%E2%80%94%20Tony%20Stark%27s%20JARVIS%20for%20macOS%20with%20Holographic%20HUD%20%26%20Gemini%20Vision!)](https://twitter.com/intent/tweet?text=%E2%9A%A1%20LKO%20Mark%203.4%20%E2%80%94%20Tony%20Stark%27s%20JARVIS%20for%20macOS%20with%20Holographic%20HUD%20%26%20Gemini%20Vision!&url=https%3A%2F%2Fgithub.com%2Fshubhransh-gupta%2FLKO-Mark-3.4)
+[![Stars](https://img.shields.io/github/stars/Yajur-Veda/LKO-Mark-3.4?style=social)](https://github.com/Yajur-Veda/LKO-Mark-3.4/stargazers)
+[![Forks](https://img.shields.io/github/forks/Yajur-Veda/LKO-Mark-3.4?style=social)](https://github.com/Yajur-Veda/LKO-Mark-3.4/network/members)
+[![Tweet](https://img.shields.io/twitter/url?url=https%3A%2F%2Fgithub.com%2FYajur-Veda%2FLKO-Mark-3.4&text=%E2%9A%A1%20LKO%20Mark%203.4%20%E2%80%94%20Tony%20Stark%27s%20JARVIS%20for%20macOS%20with%20Holographic%20HUD%20%26%20Gemini%20Vision!)](https://twitter.com/intent/tweet?text=%E2%9A%A1%20LKO%20Mark%203.4%20%E2%80%94%20Tony%20Stark%27s%20JARVIS%20for%20macOS%20with%20Holographic%20HUD%20%26%20Gemini%20Vision!&url=https%3A%2F%2Fgithub.com%2FYajur-Veda%2FLKO-Mark-3.4)
 
 <br/>
 
-**[ 🌐 VIEW LIVE MARKETING PORTAL & HUD SIMULATOR → ](https://shubhransh-gupta.github.io/LKO-Mark-3.4/)**
+**[ 🌐 VIEW LIVE MARKETING PORTAL & HUD SIMULATOR → ](https://yajur-veda.github.io/LKO-Mark-3.4/)**
 
 ---
 
@@ -141,7 +141,7 @@ flowchart TD
 
 ```bash
 # Clone the repository
-git clone https://github.com/shubhransh-gupta/LKO-Mark-3.4.git
+git clone https://github.com/Yajur-Veda/LKO-Mark-3.4.git
 cd LKO-Mark-3.4
 
 # Create and activate virtual environment
